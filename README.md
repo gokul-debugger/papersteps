@@ -1,5 +1,7 @@
 # PaperSteps
 
+Case study and project notes: [debuggerpaco.pages.dev/papersteps](https://debuggerpaco.pages.dev/papersteps/)
+
 PaperSteps is a local-first, accessible workspace for completing fillable PDF forms. It turns the interactive fields already embedded in a PDF into a guided workflow, validates required answers, and exports a new completed document without modifying the source file.
 
 [![Open PaperSteps](https://img.shields.io/badge/Live_App-Open_PaperSteps-17383B?style=for-the-badge)](https://gokul-debugger.github.io/papersteps/)
